@@ -1,0 +1,26 @@
+# 📂 Python/Jupyter Caches
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+
+#  Dependency & Env
+.venv/
+venv/
+env/
+.env
+
+# 🖥️ OS specific
+.DS_Store
+Thumbs.db
+
+# 📊 Data & Output Folders
+hasil_filtering/
+by date/
+by relevance/
+source old/
+
+# 📄 CSV Output Files
+*.csv
+
